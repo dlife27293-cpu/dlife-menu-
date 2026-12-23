@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بتكوين | Bitcoin — السويدي</title>
+<meta name="claude:search" content="صفحة مطعم برجر بالعربي: روابط الطلب والموقع، العروض، والمنيو الكامل بالأسعار. تصميم داكن بلون برتقالي وعملة دائرية كشعار. Restaurant link-in-bio and digital menu page.">
+<meta name="description" content="بتكوين — برجر لحم ودجاج، مكرونة، أرز بالدجاج وحلى بأسعار تبدأ من 11 ريال. شارع عائشة، السويدي، الرياض.">
+<meta name="theme-color" content="#141210">
+<link rel="icon" href="logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#141210;--card:#1f1a15;--line:#3a3530;--or:#FFB21E;--tx:#F5EFE6;--mu:#bdb3a6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Cairo',system-ui,sans-serif;line-height:1.6}
+a{color:var(--or)}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:34px 0 22px;text-align:center}
+.coin{width:96px;height:96px;margin:0 auto 12px;border-radius:50%;background:var(--or);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 7px #2a231b}
+.coin span{font-size:60px;font-weight:900;color:var(--bg);line-height:1;transform:rotate(-12deg)}
+h1{margin:0;font-size:40px;font-weight:900;line-height:1.2}
+h1 b{color:var(--or)}
+.sub{margin:2px 0 0;letter-spacing:5px;font-size:13px;color:#8a8076;font-weight:700}
+.tag{margin:10px 0 0;color:var(--mu)}
+.btns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:22px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;font-weight:800;font-size:17px;text-decoration:none;background:var(--card);color:var(--tx);border:1px solid var(--line)}
+.btn.p{background:var(--or);color:var(--bg);border-color:var(--or)}
+.btn svg{width:20px;height:20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(20,18,16,.96);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:6px;overflow-x:auto;padding-top:10px;padding-bottom:10px}
+nav a{flex:none;padding:6px 14px;border-radius:99px;background:var(--card);color:var(--tx);text-decoration:none;font-weight:700;font-size:15px}
+section{padding:26px 0 6px;scroll-margin-top:60px}
+h2{margin:0 0 6px;font-size:26px;font-weight:900;color:var(--or)}
+h2 small{font-size:12px;letter-spacing:2px;color:#8a8076;margin-right:8px}
+.it{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.it h3{margin:0;font-size:18px;font-weight:800}
+.it p{margin:2px 0 0;font-size:14px;color:var(--mu)}
+.pr{flex:none;width:54px;height:54px;border-radius:50%;background:var(--or);color:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:20px;line-height:1}
+.pr small{font-size:10px;font-weight:700;margin-top:2px}
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sw div{background:var(--card);border-radius:14px;padding:12px 14px}
+.sw h3{margin:0 0 4px;color:var(--or);font-size:18px}
+.sw p{margin:0;display:flex;justify-content:space-between;font-weight:700;font-size:15px}
+.hero{background:var(--or);color:var(--bg);border-radius:20px;padding:20px;display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:8px}
+.hero h3{margin:0;font-size:28px;font-weight:900}
+.hero p{margin:4px 0 0;font-weight:700;font-size:15px}
+.hero .big{flex:none;width:96px;height:96px;border-radius:50%;background:var(--bg);color:var(--or);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:36px;line-height:1}
+.hero .big small{font-size:13px}
+.of{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.of div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.of h3{margin:0;font-size:18px}
+.of p{margin:0;font-size:14px;color:var(--mu);flex:1}
+.of b{color:var(--or);font-size:22px}
+.of i{font-style:normal;font-size:12px;color:var(--or);background:#2a231b;border-radius:99px;padding:1px 10px;align-self:flex-start}
+.info{background:var(--card);border-radius:16px;padding:16px;margin-top:8px}
+.info p{margin:4px 0}
+footer{padding:28px 0 40px;text-align:center;color:#8a8076;font-size:13px}
+.tab[aria-current="true"]{box-shadow:0 0 0 3px #141210,0 0 0 6px #FFB21E}
+.pg[hidden]{display:none}
+.ofr{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#24201b;border:2px solid #4a423a;border-radius:20px;padding:16px 18px;margin-top:12px}
+.ofr.best{border-color:#FFB21E;background:#2e2518}
+.ofr h3{margin:0;font-size:24px;font-weight:900;color:#FFB21E}
+.ofr p{margin:4px 0 0;font-size:18px;font-weight:700;color:#fff;line-height:1.5}
+.ofr em{display:inline-block;margin-top:8px;font-style:normal;font-size:15px;font-weight:900;color:#000;background:#FFB21E;border-radius:99px;padding:1px 12px}
+.badge{display:inline-block;margin-bottom:4px;font-size:14px;font-weight:900;color:#000;background:#fff;border-radius:99px;padding:1px 12px}
+.pr2{flex:none;width:76px;height:76px;border-radius:50%;background:#FFB21E;color:#000;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:28px;line-height:1}
+.pr2 small{font-size:12px;margin-top:2px}
+.lead{margin:0 0 4px;font-size:18px;font-weight:800;color:#fff}
+.loyal{border:3px dashed #FFB21E;border-radius:18px;padding:14px 18px;margin-top:16px}
+.loyal h3{margin:0;font-size:22px;color:#FFB21E}.loyal p{margin:4px 0 0;font-size:18px;font-weight:700}
+.note{margin:16px 0 0;font-size:14px;color:#d8cfc4}
+.it h3{font-size:20px}.it p{font-size:15px;color:#e4dccf}
+@media (max-width:480px){.of,.sw{grid-template-columns:minmax(0,1fr)} h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header class="w">
+<img src="logo.svg" alt="شعار بتكوين" width="130" height="130" style="display:block;margin:0 auto 6px">
+<h1 dir="ltr" style="font-size:clamp(30px,10vw,46px);letter-spacing:4px">BITCOIN</h1>
+<p class="sub" dir="ltr" style="color:#FFB21E;font-size:clamp(15px,4.6vw,21px);letter-spacing:3px;font-weight:800;margin-top:4px">PASTA &amp; SANDWICH</p>
+<p class="tag" style="color:#FFB21E;font-weight:800;font-size:19px">الأشهى طعماً… والألذ مذاقاً</p>
+<div class="btns">
+<a class="btn p tab" id="t-menu" href="#menu" aria-controls="pg-menu">المنيو</a>
+<a class="btn p tab" id="t-offers" href="#offers" aria-controls="pg-offers">العروض</a>
+<a class="btn" id="wa" href="#" data-need="wa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg>اطلب واتساب</a>
+<a class="btn" id="ig" href="#" data-need="ig" target="_blank" rel="noopener">انستقرام</a>
+<a class="btn" id="tt" href="#" data-need="tt" target="_blank" rel="noopener">تيك توك</a>
+<a class="btn" id="sc" href="#" data-need="sc" target="_blank" rel="noopener">سناب شات</a>
+</div>
+</header>
+
+<nav id="cats" style="display:none" aria-label="أقسام المنيو"><div class="w">
+<a href="#beef">برجر لحم</a><a href="#chicken">برجر دجاج</a><a href="#salads">سلطات</a><a href="#pasta">مكرونة</a><a href="#rice">أرز</a><a href="#sweets">حلى</a><a href="#drinks">مشروبات</a><a href="#extras">إضافات</a>
+</div></nav>
+
+<main class="w">
+<div id="pg-offers" class="pg" hidden>
+<section>
+<h2>عروض بتكوين</h2>
+<div class="hero"><div><h3>عرض بتكوين</h3><p>2 سندوتش + بطاطس + كريب + مشروب</p><p style="font-weight:900">بدل 48.5 — وفّر 2.5 ريال</p></div><div class="big">46<small>ريال</small></div></div>
+<div class="ofr"><div><h3>عرض المحفظة</h3><p>سندوتش + باستا + حلى + 2 مشروب</p><em>بدل 52 — وفّر 3 ريال</em></div><div class="pr2">49<small>ريال</small></div></div>
+<div class="ofr"><div><h3>عرض الحوت</h3><p>دبل تشيز + باستا + حلى + مشروب</p><em>بدل 55.5 — وفّر 2.5 ريال</em></div><div class="pr2">53<small>ريال</small></div></div>
+<div class="ofr"><div><h3>عرض الشلة</h3><p>4 سندوتش + 4 بطاطس + 2 باستا + 2 حلى + 4 مشروب</p><em>بدل 136 — وفّر 3 ريال</em></div><div class="pr2">133<small>ريال</small></div></div>
+<div class="ofr"><div><h3>اللمّة تحلى</h3><p>باستا + أرز + سندوتش + مقبلات + سلطة + 2 حلى + 4 مشروبات من اختيارك</p><em>بدل 106 — وفّر 11 ريال</em></div><div class="pr2">95<small>ريال</small></div></div>
+<div class="ofr"><div><h3>كومبو بتكوين</h3><p>سندوتش من اختيارك + بطاطس + حلى + مشروب غازي</p><em>بدل 32.5 — وفّر 2.5 ريال</em></div><div class="pr2">30<small>ريال</small></div></div>
+<div class="ofr"><div><h3>كومبو الكوب</h3><p>باستا أو أرز من اختيارك + حلى + مشروب غازي</p><em>بدل 31.5 — وفّر 2.5 ريال</em></div><div class="pr2">29<small>ريال</small></div></div>
+<div class="ofr"><div><h3>عرض بتكوين الشامل</h3><p>سندوتش + سلطة + باستا + أرز + حلى + موهيتو — من كل الأقسام</p><em>بدل 78 — وفّر 2 ريال</em></div><div class="pr2">76<small>ريال</small></div></div>
+</section>
+<section>
+<h2>الأشهى طعماً… والألذ مذاقاً</h2>
+<p class="lead">لقمة تسوى… وطعم ما يُنسى</p>
+<div class="ofr"><div><h3>لمسة ذهب</h3><p>كرسبي + بطاطس + سلطة الكوب + مشروب</p><em>بدل 31.5 — وفّر 9.5 ريال</em></div><div class="pr2">22<small>ريال</small></div></div>
+<div class="ofr best"><div><span class=badge>الأكثر طلباً</span><h3>نوتيلا رويال</h3><p>بتكوين برجر + بطاطس + كريب نوتيلا + مشروب</p><em>بدل 32.5 — وفّر 2.5 ريال</em></div><div class="pr2">30<small>ريال</small></div></div>
+<div class="ofr"><div><h3>جلسة الأميرات</h3><p>2 برجر + 2 بطاطس + 2 باستا + 2 مشروب</p><em>بدل 69 — وفّر 2 ريال</em></div><div class="pr2">67<small>ريال</small></div></div>
+<div class="ofr"><div><h3>وجبة الشيخ</h3><p>دبل تشيز + سبايسي زنجر + 2 بطاطس + مشروب</p><em>بدل 44.5 — وفّر 3.5 ريال</em></div><div class="pr2">41<small>ريال</small></div></div>
+<div class="ofr"><div><h3>مجلس الربع</h3><p>3 برجر من اختيارك + 3 بطاطس + 3 مشروب</p><em>بدل 58.5 — وفّر 2.5 ريال</em></div><div class="pr2">56<small>ريال</small></div></div>
+<div class="loyal"><h3>كرت الولاء: محفظة بتكوين</h3><p>5 أختام = وجبة كرسبي مجاناً</p></div>
+</section>
+<p class="note">السندوتش: بتكوين برجر، كرسبي، سبايسي زنجر أو جريل · العروض لا تُجمع مع خصومات أخرى</p>
+</div>
+
+<div id="pg-menu" class="pg" hidden>
+<section id="beef">
+<h2>برجر لحم <small>BEEF</small></h2>
+<div class="it"><div><h3>بتكوين برجر</h3><p>لحم بقري، شيدر، خس، طماطم، صوص بتكوين + بطاطس + مشروب غازي</p></div><div class="pr">16<small>ريال</small></div></div>
+<div class="it"><div><h3>بتكوين دبل تشيز</h3><p>لحم بقري دبل، شيدر مزدوج، بصل مكرمل، مخلل + بطاطس + مشروب غازي</p></div><div class="pr">23<small>ريال</small></div></div>
+</section>
+<section id="chicken">
+<h2>برجر دجاج <small>CHICKEN</small></h2>
+<div class="it"><div><h3>كرسبي تشكن</h3><p>صدر دجاج مقرمش، كول سلو، مايونيز + بطاطس + مشروب غازي</p></div><div class="pr">17<small>ريال</small></div></div>
+<div class="it"><div><h3>سبايسي زنجر</h3><p>دجاج مقرمش حار، هالبينو، خس، صوص حار + بطاطس + مشروب غازي</p></div><div class="pr">18<small>ريال</small></div></div>
+<div class="it"><div><h3>جريل تشكن</h3><p>صدر دجاج مشوي متبّل، خس، طماطم، صوص ثوم + بطاطس + مشروب غازي</p></div><div class="pr">17<small>ريال</small></div></div>
+</section>
+
+<section id="salads">
+<h2>سلطات <small>SALADS</small></h2>
+<div class="it"><div><h3>سيزر سلاد بالدجاج</h3><p>خس روماني، دجاج مشوي، خبز محمص، بارميزان، صوص سيزر</p></div><div class="pr">13<small>ريال</small></div></div>
+<div class="it"><div><h3>سلطة الكوب</h3><p>خضار طازجة، ذرة، خيار، طماطم كرزية بصوص الليمون — في كوب ورقي</p></div><div class="pr">11<small>ريال</small></div></div>
+</section>
+
+<section id="pasta">
+<h2>مكرونة في كوب <small>PASTA CUP</small></h2>
+<div class="it"><div><h3>فيتوتشيني صوص أبيض</h3><p>ألفريدو كريمي بالدجاج والمشروم</p></div><div class="pr">15<small>ريال</small></div></div>
+<div class="it"><div><h3>فيتوتشيني روزيه</h3><p>صوص طماطم بالكريمة مع الدجاج</p></div><div class="pr">15<small>ريال</small></div></div>
+</section>
+
+<section id="rice">
+<h2>أرز بالدجاج <small>RICE BOWLS</small></h2>
+<div class="it"><div><h3>أرز كريمي بالدجاج</h3><p>أرز بصوص الكريمة والمشروم وقطع الدجاج</p></div><div class="pr">14<small>ريال</small></div></div>
+<div class="it"><div><h3>أرز بتكوين</h3><p>أرز بخلطة بتكوين الخاصة مع الدجاج</p></div><div class="pr">14<small>ريال</small></div></div>
+<div class="it"><div><h3>أرز دجاج خضار</h3><p>أرز بالبهارات مع خضار مشكّلة ودجاج</p></div><div class="pr">14<small>ريال</small></div></div>
+</section>
+
+<section id="sweets">
+<h2>الحلى <small>SWEETS</small></h2>
+<div class="sw">
+<div><h3>بان كيك</h3><p><span>نوتيلا</span><span>13</span></p><p><span>لوتس</span><span>13</span></p><p><span>كندر</span><span>13</span></p></div>
+<div><h3>كريب</h3><p><span>نوتيلا وموز</span><span>13</span></p><p><span>لوتس</span><span>13</span></p><p><span>كندر</span><span>13</span></p></div>
+<div><h3>وافل</h3><p><span>نوتيلا</span><span>14</span></p><p><span>كراميل وفواكه</span><span>14</span></p><p><span>كندر</span><span>14</span></p></div>
+<div><h3>فرنش توست</h3><p><span>عسل وقرفة</span><span>14</span></p><p><span>بستاشيو</span><span>14</span></p><p><span>كندر</span><span>14</span></p></div>
+</div>
+</section>
+
+<section id="drinks">
+<h2>مشروبات <small>DRINKS</small></h2>
+<div class="it"><div><h3>مشروب غازي</h3></div><div class="pr">3.5<small>ريال</small></div></div>
+<div class="it"><div><h3>مياه</h3></div><div class="pr">2<small>ريال</small></div></div>
+<div class="it"><div><h3>موهيتو</h3><p>جميع النكهات</p></div><div class="pr">7<small>ريال</small></div></div>
+</section>
+
+<section id="extras">
+<h2>الإضافات <small>EXTRAS</small></h2>
+<div class="it"><div><h3>إضافة لحم</h3></div><div class="pr">6<small>ريال</small></div></div>
+<div class="it"><div><h3>إضافة دجاج</h3></div><div class="pr">5<small>ريال</small></div></div>
+<div class="it"><div><h3>إضافة خضروات</h3></div><div class="pr">5<small>ريال</small></div></div>
+<div class="it"><div><h3>إضافة صوص</h3><p>صوص من اختيارك</p></div><div class="pr">3<small>ريال</small></div></div>
+</section>
+
+
+<section id="info">
+<h2>موقعنا</h2>
+<div class="info">
+<p><b>العنوان:</b> شارع عائشة — حي السويدي، الرياض</p>
+<p id="hrs"><b>أوقات العمل:</b> <span></span></p>
+<p id="ph"><b>للطلب:</b> <a href="#"></a></p>
+</div>
+</section>
+</div>
+</main>
+<footer class="w">الأسعار بالريال السعودي وشاملة ضريبة القيمة المضافة<br>بتكوين — أحد مشاريع D.Life</footer>
+
+<script>
+/* ===== عدّل هذه البيانات فقط ===== */
+var CONFIG = {
+  whatsapp: "",      // رقم الطلبات بالصيغة الدولية بدون + مثل 9665XXXXXXXX
+  instagram: "",     // اسم الحساب فقط مثل bitcoinburger.sa
+  tiktok: "",
+  snapchat: "",
+  hours: "",         // مثل: يومياً 1 ظهراً – 2 فجراً
+  mapLink: ""        // رابط قوقل ماب بعد توثيق الموقع
+};
+/* ================================== */
+(function(){
+  function hide(el){ if(el) el.style.display="none"; }
+  var c=CONFIG, wa=document.getElementById("wa");
+  if(c.whatsapp){ wa.href="https://wa.me/"+c.whatsapp+"?text="+encodeURIComponent("السلام عليكم، أبغى أطلب من بتكوين"); wa.target="_blank"; }
+  else hide(wa);
+  var ig=document.getElementById("ig"); if(c.instagram) ig.href="https://instagram.com/"+c.instagram; else hide(ig);
+  var tt=document.getElementById("tt"); if(c.tiktok) tt.href="https://www.tiktok.com/@"+c.tiktok; else hide(tt);
+  var sc=document.getElementById("sc"); if(c.snapchat) sc.href="https://www.snapchat.com/add/"+c.snapchat; else hide(sc);
+  
+  if(c.hours) document.querySelector("#hrs span").textContent=c.hours; else hide(document.getElementById("hrs"));
+  var ph=document.querySelector("#ph a");
+  if(c.whatsapp){ ph.textContent="0"+c.whatsapp.replace(/^966/,""); ph.href=wa.href; } else hide(document.getElementById("ph"));
+})();
+
+(function(){
+  var tabs={menu:document.getElementById("t-menu"),offers:document.getElementById("t-offers")};
+  var pgs={menu:document.getElementById("pg-menu"),offers:document.getElementById("pg-offers")};
+  var cats=document.getElementById("cats");
+  var cur=null;
+  function show(k,scroll){
+    cur=k;
+    for(var x in pgs){var on=x===k;pgs[x].hidden=!on;tabs[x].setAttribute("aria-current",on?"true":"false");tabs[x].setAttribute("aria-expanded",on?"true":"false");}
+    cats.style.display=k==="menu"?"":"none";
+    if(scroll&&k) pgs[k].scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  function toggle(k){ if(cur===k){history.replaceState(null,"",location.pathname);show(null,false);} else {history.replaceState(null,"","#"+k);show(k,true);} }
+  function fromHash(scroll){var h=location.hash.slice(1);if(h==="offers"||h==="menu")show(h,scroll);}
+  tabs.menu.addEventListener("click",function(e){e.preventDefault();toggle("menu");});
+  tabs.offers.addEventListener("click",function(e){e.preventDefault();toggle("offers");});
+  addEventListener("hashchange",function(){fromHash(true);});
+  var h0=location.hash.slice(1);show(h0==="offers"||h0==="menu"?h0:null,false);
+})();
+</script>
+</body>
+</html>
